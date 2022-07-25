@@ -1,9 +1,9 @@
-### Information
+**Information**
 
-**Auto completion**\
+*Auto completion:*\
 All commands support auto-completion, you will have auto-completion for the player name but also for map name but you need at least one character to trigger map name auto-completion.
 
-**Arguments**\
+*Arguments:*\
 For arguments of commands below I followed some rules :
 - `[]` are used to define an optional argument
 - `<>` are used to define a mandatory argument
