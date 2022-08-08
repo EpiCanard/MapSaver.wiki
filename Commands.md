@@ -10,10 +10,10 @@ For arguments of commands below I followed some rules :
 - if your map name contains spaces you can surround it with double quotes. (i.e /mapsaver save "my awesome map")
 - you can use colors in your map name with the character `&` (i.e /mapsaver save "&cmy &bawesome map")
 
-*Default behavior with param "map_name":*
+*Default behavior with param "map_name":*\
 All commands that request the optional map_name parameter , if it is not filled in, the command will try to use the map you have in hand.
 
-*Alias:*
+*Alias:*\
 MapSaver can be used with command `mapsaver` but also with its aliases: `maps` and `msaver`.
 
 ---
