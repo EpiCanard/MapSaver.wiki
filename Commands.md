@@ -131,6 +131,8 @@ Admin permission: `mapsaver.admin.commands.info`
 This command displays the details of a map that has been previously saved.\
 If the map is private or does not exist you will have an error. 
 
+![Screenshot_20220811_232841](https://user-images.githubusercontent.com/29657498/184245460-6069ff88-4db6-4ac6-941f-383ffb3fc07d.png)
+
 ## Visibility
 
 **Usage:**
