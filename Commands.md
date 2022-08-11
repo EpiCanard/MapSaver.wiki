@@ -67,6 +67,8 @@ Admin permission: `mapsaver.admin.commands.update`
 This command is used to update an existing map. It updates the data in the database and also updates the Locked copy.\
 This way you can have a picture of your city all over the server that will update whenever you want without having to take your maps out of their frame.
 
+A message will be send to Bungee to sync the map over all servers.
+
 *Before Update*
 
 NB: On the right the saved minecraft map not locked. On the left and in the item frame the locked map get with import command.\
